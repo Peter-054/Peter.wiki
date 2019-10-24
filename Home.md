@@ -2,7 +2,6 @@
 
 > The princess of hills, Kodaikanal, is one of the most famous hill stations in Southern India. The Queen of Hills also called the Kashmir, and yet the elegance and charm of Munnar, like the queen, make it a love of the traveller's heart. It is also called the Kashmir of Kerala and the Ooty. But, most travellers can't get the most from this gem. There is, therefore, a full guide to help plan the perfect ([travels in kodaikanal](http://www.peterholidays.com/)), India with information on how to reach, what to see, where to stay([rooms in kodaikanal](http://www.peterholidays.com/))and what to eat.
 
-
 # Easiest Ways to reach Kodaikanal
 
 The fastest way to get to Kodaikanal is to fly to Coimbatore or Madurai and then to hire a cab to get to the Kodaikanal. Madurai is nearer and takes about 2.5-3 hours while Coimbatore is on the way to Kodaikanal for about 4 hours. Bangalore and Chennai visitors can easily drive to Kodaikanal, and there are even some coming from Hyderabad. There are also a variety of windmills on the road from Coimbatore to Kodaikanal if you like to select them. Private cabs would be around 3000-3300 Rs. from Coimbatore to Kodaikanal. As a secure, courteous and fare taxi service, we would suggest [Queen Tours and Travel](http://www.peterholidays.com/). You can check the website here[Check the Website here](http://www.peterholidays.com/).
